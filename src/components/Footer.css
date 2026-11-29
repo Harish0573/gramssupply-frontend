@@ -1,0 +1,82 @@
+.gf{margin-top:60px;background:#212121;color:#e0e0e0;font-size:16px}
+.gf-inner{width:min(1400px,calc(100% - 48px));margin:0 auto;padding:56px 0 36px;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:36px}
+.gf-brand strong{font-family:"Cormorant Garamond","Noto Serif Devanagari",Georgia,serif;font-size:38px;color:#fff;font-weight:700}.gf-brand strong span{color:#ffffff}
+.gf-brand p{margin:10px 0 16px;max-width:360px;line-height:1.5}
+.gf-help{color:#ffffff;font-weight:800;text-decoration:none}.gf-help:hover{text-decoration:underline}
+.gf nav{display:flex;flex-direction:column;gap:10px}
+.gf h4{margin:0 0 6px;color:#ffffff;font-size:14px;letter-spacing:1.4px;text-transform:uppercase}
+.gf nav a{color:#e0e0e0;text-decoration:none;font-weight:500}.gf nav a:hover{color:#ffffff;text-decoration:underline}
+.gf-bottom{border-top:1px solid #ffffff26;padding:20px 24px;text-align:center;font-size:14px;color:#bdbdbd}
+@media(max-width:900px){.gf-inner{grid-template-columns:1fr 1fr}.gf-brand{grid-column:1/-1}}
+@media(max-width:520px){.gf-inner{grid-template-columns:1fr;width:calc(100% - 32px)}}
+
+
+/* ===== SOCIAL MEDIA ICONS FIX ===== */
+
+.gf .gf-social {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.gf .gf-social a {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px;
+    padding: 0 !important;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    color: #e0e0e0;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.gf .gf-social svg {
+    display: block;
+    width: 20px !important;
+    height: 20px !important;
+    min-width: 20px !important;
+    min-height: 20px !important;
+    max-width: 20px !important;
+    max-height: 20px !important;
+    flex-shrink: 0;
+}
+
+/* WhatsApp hover */
+.gf .gf-social a:nth-child(1):hover {
+    background: #25D366;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Instagram hover */
+.gf .gf-social a:nth-child(2):hover {
+    background: #E1306C;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Facebook hover */
+.gf .gf-social a:nth-child(3):hover {
+    background: #1877F2;
+    color: white;
+    transform: translateY(-3px);
+}
+/* Global footer: keep the original design and clear fixed purchase controls. */
+.gf{width:100%;position:static;clear:both}
+body:has(.pd-shop) .gf{padding-bottom:calc(96px + env(safe-area-inset-bottom, 0px))}
+@media(max-width:768px){
+  body:has(.cart-page .summary-checkout-btn) .gf{padding-bottom:80px}
+}
+/* Categories previously used independent viewport-height scroll panes.
+   Let the document scroll to the shared footer after the category content. */
+body #root .ac-screen{height:auto;min-height:100dvh;overflow:visible}
+body #root .ac-screen .ac-body{overflow:visible;flex:1 0 auto;align-items:stretch}
+body #root .ac-screen .ac-content,body #root .ac-screen .ac-sidebar{overflow:visible;overscroll-behavior:auto}

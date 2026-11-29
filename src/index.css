@@ -1,0 +1,83 @@
+
+/* ===== GLOBAL RESET ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== HTML SETTINGS ===== */
+
+html {
+    scroll-behavior: smooth;
+    font-size: 17px;
+    overflow-x: clip;
+    overflow-y: visible;
+}
+
+/* ===== BODY SETTINGS ===== */
+
+body {
+    margin: 0;
+    overflow-x: clip;
+    overflow-y: visible;
+    font-size: 1rem;
+    line-height: 1.5;
+    font-family: "Mukta", Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #212121;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ===== REACT ROOT ===== */
+
+#root {
+    width: 100%;
+    min-height: 100vh;
+    overflow: visible;
+}
+
+/* ===== FORM ELEMENTS ===== */
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* ===== LINKS ===== */
+
+a {
+    color: inherit;
+}
+
+/* ===== IMAGES ===== */
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ===== TEXT SELECTION ===== */
+
+::selection {
+    background: #dbeafe;
+    color: #172337;
+}
+
+/* ===== REDUCE MOTION ===== */
+
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+}
+

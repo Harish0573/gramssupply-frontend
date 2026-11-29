@@ -1,0 +1,4 @@
+# Bulk catalogue setup
+Set CATALOGUE_ADMIN_CODES to your trusted existing customer code (CUS... from your account or customers table). Multiple codes can be comma-separated. Sign in as that customer in the frontend. Product POST/PUT/DELETE now require this account. No admin codes means writes are denied. Existing public reads are unchanged.
+Restore your local database password configuration privately; it is excluded from this ZIP.
+Use the updated frontend with this backend. Copy authorized exact images into public/products and import CSV/XLSX using the existing admin dashboard. The bulk endpoint saves all valid submitted rows in one transaction or rolls back on error. Image existence is checked in the browser, not on the backend. Duplicate checks are not concurrency-safe. No real catalogue supplied.

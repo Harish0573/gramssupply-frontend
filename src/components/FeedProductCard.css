@@ -1,0 +1,11 @@
+.fk-home .feed-grid,.catalog-results .products-grid.feed-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 12px;width:100%;min-width:0;padding:0;align-items:start;}
+.feed-grid .feed-card{position:relative;min-width:0;width:100%;margin:0;background:#fff;}
+.feed-grid .feed-link{display:block;color:#212121;text-decoration:none;min-width:0;}
+.feed-grid .feed-image{width:100%;aspect-ratio:3/4;background:#f5f5f5;border-radius:6px;overflow:hidden;display:flex;align-items:center;justify-content:center;}
+.feed-grid .feed-image img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .2s;}
+.feed-grid .feed-card:hover img{transform:scale(1.025);}
+.feed-grid .feed-name{display:block;font-size:14px;line-height:1.4;margin-top:6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.feed-grid .feed-price{display:block;font-size:15px;line-height:1.5;font-weight:700;}
+.feed-grid .feed-heart{position:absolute;top:8px;right:8px;border:0;background:#fff;color:#2874f0;border-radius:50%;width:30px;height:30px;display:grid;place-items:center;padding:0;cursor:pointer;}
+.feed-grid .empty-products{grid-column:1/-1;}
+@media(max-width:768px){.fk-home .feed-grid,.catalog-results .products-grid.feed-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 8px;}.feed-grid .feed-name{font-size:12px;}.feed-grid .feed-price{font-size:14px;}}
